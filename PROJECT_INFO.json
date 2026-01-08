@@ -1,0 +1,16 @@
+{
+  "project_name": "ProCalculator",
+  "package_name": "com.procalc.app",
+  "features": [
+    "Basic and advanced math (sqrt, brackets)",
+    "History log with cleanup",
+    "Material 3 Dynamic Theming",
+    "Arabic/English support",
+    "Responsive Grid Layout",
+    "Smart Expression Parsing with exp4j"
+  ],
+  "build_system": "Gradle Kotlin DSL",
+  "java_version": 17,
+  "min_sdk": 24,
+  "target_sdk": 34
+}
